@@ -27,7 +27,10 @@ in which any model's prediction can be expressed and scored.
 ## The idea
 
 <p align="center">
-  <img src="media/trim_idea.png" width="900" alt="Three panels: camera coordinates depend on the view; the trocar is a fixed physical anchor; a state that survives a camera change">
+  <picture>
+    <source media="(max-width: 700px)" srcset="media/trim_idea_phone.png">
+    <img src="media/trim_idea.png" width="900" alt="Three panels: camera coordinates depend on the view; the trocar is a fixed physical anchor; a state that survives a camera change">
+  </picture>
 </p>
 
 ## On real video
